@@ -9,7 +9,7 @@ It is designed with 3 things in mind:
 
 And example is shown here:
 
-`ezppm::Image example (512, 512, ezppm::Colors::White); //last parameter isnt explicit`
-`example.fill(ezppm::Colors::Blue, 64,64,128,128); //create a 64 x 64 blue rectangle`
-`example.write("Example"); `
+```ezppm::Image example (512, 512, ezppm::Colors::White); //last parameter isnt explicit`
+example.fill(ezppm::Colors::Blue, 64,64,128,128); //create a 64 x 64 blue rectangle`
+example.write("Example");```
 There is an example of a mandlebrot set renderer in **examples.cpp**
